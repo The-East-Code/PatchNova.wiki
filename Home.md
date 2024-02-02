@@ -8,7 +8,7 @@ Welcome to the DevState wiki!
 
 ## 3. [Pitch Ideas](https://github.com/The-East-Code/DevState/wiki/Pitch-Ideas)
 
-## 4. [Selected Idea]()
+## 4. [Selected Idea](https://github.com/The-East-Code/DevState/wiki/Update-Checker-Pro)
 
 ## 4. Wireframe
 
