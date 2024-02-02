@@ -10,7 +10,7 @@ Welcome to the DevState wiki!
 
 ## 4. [Selected Idea](https://github.com/The-East-Code/DevState/wiki/Update-Checker-Pro)
 
-## 4. Wireframe
+## 5. Wireframe
 
 
 
