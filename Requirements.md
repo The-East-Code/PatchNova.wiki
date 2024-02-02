@@ -3,7 +3,7 @@
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Requirements](#system-requirements)
-3. [Requirements.txt](#requirements.txt)
+3. [Requirements.txt](#requirements)
 
 
 ## Introduction
