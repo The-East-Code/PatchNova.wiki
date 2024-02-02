@@ -10,7 +10,7 @@ Welcome to the DevState wiki!
 
 ## 4. [PatchNova - Selected Idea](https://github.com/The-East-Code/PatchNova/wiki/PatchNova)
 
-## 5. Wireframe
+## 5. [Wireframe](https://www.figma.com/file/944d8MEWVu61UYJFLtKsig/PatchNova?type=whiteboard&node-id=0%3A1&t=XQmFbgnWFyCp6M9J-1)
 
 ## 6. [User Stories](https://github.com/The-East-Code/PatchNova/wiki/User-Stories)
 
