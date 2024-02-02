@@ -5,7 +5,6 @@
 2. [System Requirements](#system-requirements)
 3. [Requirements.txt](#requirements-txt)
 
-
 ## Introduction
 
 PatchNova is a software update management tool designed to streamline the process of checking and applying updates for operating systems and installed software. This documentation provides information on system requirements, installation instructions, and usage guidelines.
@@ -23,6 +22,7 @@ Before installing and using PatchNova, ensure that your system meets the followi
    ```bash
    pip install -r requirements.txt
    ```
+
 ## Requirements.txt
 
    The contents of `requirements.txt` include:
@@ -66,4 +66,3 @@ Before installing and using PatchNova, ensure that your system meets the followi
 - **Memory and CPU:** The resource requirements may vary. Ensure that your system meets or exceeds the recommended hardware specifications.
 
 - **Security Considerations:** Avoid running PatchNova with elevated privileges unless necessary. Follow security best practices.
-
