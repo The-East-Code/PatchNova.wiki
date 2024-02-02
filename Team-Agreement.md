@@ -12,6 +12,12 @@
 - Probate Real Estate Lead Scraper
 - Real Estate Title Lead Scraper
 
+## Project Management Tool
+- Invision
+
+## WhiteBoard Tool
+- Figma
+
 ## GitFlow
 
 ### Our Branch Structure:
