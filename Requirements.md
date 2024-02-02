@@ -1,4 +1,4 @@
-# PatchNova System and Software Requirements Specification
+# PatchNova System and Software Requirements
 
 ## Table of Contents
 1. [Introduction](#introduction)
