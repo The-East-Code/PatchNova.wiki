@@ -1,4 +1,4 @@
-### **Project Idea 1: **
+### **Winner**
 #### **Name of Project: "Update Checker Pro"**
 
 **Summary:**
@@ -15,7 +15,7 @@ Manually checking for software updates is time-consuming and often leads to user
 
 ---
 
-### **Project Idea 2: **
+### **Project Idea 2**
 #### **Name of Project: "Probate Real Estate Lead Scraper"**
 
 **Summary:**
@@ -32,7 +32,7 @@ Identifying probate real estate leads manually is labor-intensive, and the infor
 
 ---
 
-### **Project Idea 3: **
+### **Project Idea 3**
 #### **Name of Project: "Real Estate Title Lead Scraper"**
 
 **Summary:**
