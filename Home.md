@@ -4,7 +4,7 @@ Welcome to the DevState wiki!
 
 ## 1. [Team Agreement](https://github.com/The-East-Code/DevState/wiki/Team-Agreement)
 
-## 2. Project Deck
+## 2. [Project Deck](https://docs.google.com/presentation/d/1qtk-lBF2fSDQ6VZPyW7gcigbV21u-4x-UEj0RwBaDp0/edit?usp=sharing)
 
 
 
