@@ -1,5 +1,5 @@
 
-1. **Check Operating System Updates User Story**
+## 1. **Check Operating System Updates User Story**
 *Title*: User Checks for Operating System Updates
 
 *As a*: Laptop user
@@ -15,7 +15,7 @@
 - A dialog box displays the result of the update check, including instructions or update information.
 - For Windows and macOS users, an option to open the browser to the update page is provided after checking for updates.
 
-2. **Check Software Updates User Story**
+## 2. **Check Software Updates User Story**
 *Title*: User Checks for Installed Software Updates
 
 *As a*: Python developer
@@ -30,7 +30,7 @@
 - A dialog box shows up for each package indicating whether it is up to date or if an update is available, including the current and the latest version numbers.
 - The application logs the outcome of each package checked.
 
-3. **Change Log File Location User Story**
+## 3. **Change Log File Location User Story**
 *Title*: User Changes the Location of Log Files
 
 *As a*: Security-conscious user
@@ -45,7 +45,7 @@
 - Once a new location is selected, the application updates the file paths for the log handlers to the new directory.
 - A dialog box confirms the update of the log file location.
 
-4. **User Receives Update Notifications User Story**
+## 4. **User Receives Update Notifications User Story**
 *Title*: User Receives Notifications for Critical Updates
 
 *As a*: System administrator
@@ -60,7 +60,7 @@
 - The dialog provides options to view more information or to remind the user later.
 - The application logs the notification event and the user’s response.
 
-5. **View Update History User Story**
+## 5. **View Update History User Story**
 *Title*: User Views History of Update Checks
 
 *As a*: Regular user
