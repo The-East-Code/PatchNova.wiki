@@ -3,7 +3,7 @@
 ## Planning Meeting
 **Members:** Steph, Niles, Ekow, Latherio, Negin
 
-**9:30 am PST -**
+**9:30 am PST - 6:00 pm PST**
 
 **Project Ideas:**
 - Update Checker Pro
