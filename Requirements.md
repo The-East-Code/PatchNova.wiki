@@ -3,7 +3,7 @@
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Requirements](#system-requirements)
-3. [Requirements.txt](#requirements-txt)
+3. [Requirements](#requirements)
 
 ## Introduction
 
@@ -23,7 +23,7 @@ Before installing and using PatchNova, ensure that your system meets the followi
    pip install -r requirements.txt
    ```
 
-## Requirements.txt
+## Requirements
 
    The contents of `requirements.txt` include:
    ```plaintext
