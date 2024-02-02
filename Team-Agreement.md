@@ -3,6 +3,8 @@
 ## Planning Meeting
 **Members:** Steph, Niles, Ekow, Latherio, Negin
 
+## Date: 2.2.24
+
 **9:30 am PST - 6:00 pm PST**
 
 **Project Ideas:**
