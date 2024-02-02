@@ -14,6 +14,10 @@ Welcome to the DevState wiki!
 
 ## 6. [User Stories](https://github.com/The-East-Code/PatchNova/wiki/User-Stories)
 
+## 7. [Domain Modeling]()
+
+## 8. [Software Requirements]()
+
 
 
 
