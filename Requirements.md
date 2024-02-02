@@ -1,9 +1,9 @@
-# PatchNova Documentation
+# PatchNova System and Software Requirements Specification
 
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Requirements](#system-requirements)
-3. [Requirements.txt](#requirements)
+3. [Requirements.txt](#requirements-txt)
 
 
 ## Introduction
