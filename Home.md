@@ -12,7 +12,7 @@ Welcome to the DevState wiki!
 
 ## 5. Wireframe
 
-## 6. [User Stories]()
+## 6. [User Stories](https://github.com/The-East-Code/PatchNova/wiki/User-Stories)
 
 
 
