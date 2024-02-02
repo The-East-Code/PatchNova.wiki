@@ -218,3 +218,35 @@ Describe at least:
 - Submit a link to the GitHub markdown file for the Team Agreement.
 - Notify the instructor when ready for review.
 
+### Advice on GitFlow from Kim Damalas
+
+### Structure
+- One main branch locked down, requiring 2 people to push.
+- One development branch (dev) with the same restriction.
+- Multiple feature branches for individual or paired work.
+
+### Workflow
+1. Developers use feature branches for daily coding with several commits.
+2. After code review by the team, push feature(s) to the dev branch (ideally daily).
+3. Leave dev to collect all project code until the code base is locked by the team.
+4. Push dev to main at the time of production release (before or after presentation but before Canvas submission).
+
+### Daily Routine
+- Before starting any work, perform a `git pull origin main` to the local machine.
+- Create a new branch (`git checkout -b <branch feature name>`) to ensure the latest code base.
+
+### Best Practices
+- Always build feature branches off main.
+- In Pull Requests (PRs), avoid choosing the option to delete feature branches.
+- You might need to go back to them to fix something and re-push.
+
+### Testing
+- Create a testing feature branch for early testing or a standalone testing branch as a copy of dev.
+- Testing branch README should have a description of additions after testing, as it effectively locks the code for testing.
+- Ensure that the code is fully capable with all main features done before creating the top-level testing branch.
+
+### Additional Notes
+- Avoid copying over too early; ensure the code is close to completion before creating testing branches.
+- Testing can occur simultaneously with other development tasks.
+- Committing to a feature branch means the code is saved and recoverable, even if you don't push to dev.
+
