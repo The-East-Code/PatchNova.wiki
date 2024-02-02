@@ -74,3 +74,5 @@
 - The user can access a history section in the application that displays a list of all update checks.
 - The history includes details such as the type of update checked (OS or software), the result (update found or up to date), and any actions taken by the user.
 - The user can clear the history or export it for record-keeping purposes.
+
+Drafted by: Negin Koushkakinejad
