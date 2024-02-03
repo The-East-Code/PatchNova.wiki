@@ -14,7 +14,7 @@ Welcome to the DevState wiki!
 
 ## 6. [User Stories](https://github.com/The-East-Code/PatchNova/wiki/User-Stories)
 
-## 7. [Domain Modeling]()
+## 7. [Domain Modeling](https://www.figma.com/file/0axSV8CKdZDOEVoqC6RW4z/Domain-Modeling?type=design&mode=design&t=y8oZsQ7qkDEi0nQI-1)
 
 ## 8. [Software Requirements]()
 
