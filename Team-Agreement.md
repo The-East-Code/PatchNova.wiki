@@ -14,6 +14,7 @@
 
 ## Project Management Tool
 - Invision
+- [Project Week Kanban](https://patchnova.invisionapp.com/freehand/ProjectWeekPlan-S5XuSVBHq)
 
 ## WhiteBoard Tool
 - Figma
