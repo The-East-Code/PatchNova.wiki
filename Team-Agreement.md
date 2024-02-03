@@ -17,7 +17,7 @@
 - [Project Week Kanban](https://patchnova.invisionapp.com/freehand/ProjectWeekPlan-S5XuSVBHq)
 
 ## WhiteBoard Tool
-- Figma
+- [Figma](https://www.figma.com/file/944d8MEWVu61UYJFLtKsig/PatchNova?type=whiteboard&node-id=0%3A1&t=XQmFbgnWFyCp6M9J-1)
 
 ## GitFlow
 
