@@ -5,7 +5,7 @@
 ## 1. **Check Operating System Updates User Story**
 *Title*: User Checks for Operating System Updates
 
-*As a*: Laptop user
+*As a*: Computer user whether personal or professional 
 
 *I want*: To check if there are any available updates for my operating system
 
@@ -14,56 +14,39 @@
 *Acceptance Criteria*:
 - The application displays the current hardware information upon launching.
 - Upon clicking the “Check for Updates” button, the application asks for user consent to proceed with checking for updates.
-- If consent is given, the application identifies the operating system and checks for available updates using the appropriate method (web scraping for Windows and iOS, command line for Linux).
+- If consent is given, the application identifies the operating system and checks for available updates using the appropriate method (using the systems built in update platform pulling those updates for Windows and iOS, command line for Linux).
 - A dialog box displays the result of the update check, including instructions or update information.
-- For Windows and macOS users, an option to open the browser to the update page is provided after checking for updates.
 
-## 2. **Check Software Updates User Story**
-*Title*: User Checks for Installed Software Updates
 
-*As a*: Python developer
+## 2. **Check Software installed on OS and Version **
+*Title*: User Checks for Installed Software 
 
-*I want*: To check if there are updates available for the Python packages I have installed
+*As a*: Developer, or any IT professional, or personal user
 
-*So that*: I can update my packages to the latest versions for bug fixes and new features.
+*I want*: To check current version information for any software I have installed on my OS in one 
 
-*Acceptance Criteria*:
-- The user clicks on the “Check Software Updates” button to start the check.
-- The application lists all installed Python packages and checks if there is a newer version available for each package.
-- A dialog box shows up for each package indicating whether it is up to date or if an update is available, including the current and the latest version numbers.
-- The application logs the outcome of each package checked.
-
-## 3. **Change Log File Location User Story**
-*Title*: User Changes the Location of Log Files
-
-*As a*: Security-conscious user
-
-*I want*: To change the default location where the application’s log files are stored
-
-*So that*: I can secure the logs in a custom directory that I monitor regularly.
+*So that*: I can update my packages to the latest versions for bug fixes and new features, this is also very helpful when troubleshooting software and hardware issues.
 
 *Acceptance Criteria*:
-- The user clicks on the “Choose Log Location” button to select a new directory for log files.
-- A file dialog opens allowing the user to navigate to and select a new directory.
-- Once a new location is selected, the application updates the file paths for the log handlers to the new directory.
-- A dialog box confirms the update of the log file location.
+- The user clicks on the “Installed Software” button to start the check.
+- The application lists all installed Programs and packages and provides the installed version for each package and program installed on OS.
 
-## 4. **User Receives Update Notifications User Story**
-*Title*: User Receives Notifications for Critical Updates
 
-*As a*: System administrator
+## 3. **View Log File User Story**
+*Title*: User opens the Location of Log Files
 
-*I want*: To receive a notification if there is a critical update available for my operating system or software packages
+*As a*: Superuser or IT Pro
 
-*So that*: I can take immediate action to update the system for maintaining security and performance.
+*I want*: View the application’s log files 
+
+*So that*: I can that I monitor update history regularly and also use to assist me with errors in troubleshooting.
 
 *Acceptance Criteria*:
-- The application checks for updates in the background at a set interval.
-- If a critical update is found, the application displays a custom dialog with the update details and urgency level.
-- The dialog provides options to view more information or to remind the user later.
-- The application logs the notification event and the user’s response.
+- The user clicks on the “View Logs” button to show the directory for log files.
+- A popup window opens with two tabs for update history and error logs.
 
-## 5. **View Update History User Story**
+
+## 4. **View Update History User Story**
 *Title*: User Views History of Update Checks
 
 *As a*: Regular user
