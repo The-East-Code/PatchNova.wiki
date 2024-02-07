@@ -16,7 +16,7 @@ Welcome to the DevState wiki!
 
 ## 7. [Domain Modeling](https://www.figma.com/file/0axSV8CKdZDOEVoqC6RW4z/Domain-Modeling?type=design&mode=design&t=y8oZsQ7qkDEi0nQI-1)
 
-## 8. [Software Requirements]()
+## 8. [Software Requirements](https://github.com/The-East-Code/PatchNova/wiki/Software-Requirements)
 
 
 
