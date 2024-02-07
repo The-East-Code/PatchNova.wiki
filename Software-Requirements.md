@@ -1,7 +1,7 @@
 # Here's a list of libraries and software requirements for PatchNova:
 
-tkinter: GUI library for Python.
-ttk: Themed Tkinter, for creating more modern-looking widgets.
+1. tkinter: GUI library for Python.
+1. ttk: Themed Tkinter, for creating more modern-looking widgets.
 messagebox: Part of tkinter, used for displaying message boxes.
 filedialog: Also part of tkinter, used for opening and saving files.
 Listbox: A widget for displaying a list of items.
