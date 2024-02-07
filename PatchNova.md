@@ -11,11 +11,11 @@ View detailed information about your system's hardware, including the operating 
 ### Operating System Updates:
 Effortlessly check for the latest updates for your operating system. PatchNova Update Checker supports Windows and macOS, keeping you informed about the newest features, security patches, and enhancements.
 
-### Software Updates:
-Scan your installed software for updates with a single click. Stay current with the latest versions of your applications, enhancing performance, resolving bugs, and benefiting from new features.
+### Software Version info:
+Scan your installed software with a single click. Stay in the know when it comes to version information. This feature can be useful when troubleshooting software or hardware issues.
 
-### Customizable Log Files:
-Track your update history and errors in a customizable log file. Choose your preferred location to store logs, providing transparency and accountability for update checks and system health.
+### Update & Error Log Files:
+Track your update history and errors in a popup log window. We store your logs, providing transparency and accountability for update checks and system health.
 
 ### User Consent and Control:
 PatchNova Update Checker prioritizes user consent, ensuring you have control over the update process. Decide when to check for updates and stay informed about the changes you are applying to your system.
@@ -35,7 +35,7 @@ PatchNova Update Checker boasts an intuitive and user-friendly interface, making
   Enhance the security of your operating system and applications with prompt updates and security patches.
 
 - **Performance:**
-  Optimize your system's performance by keeping software up-to-date and compatible with the latest technologies.
+  Optimize your system's performance by keeping you informed so you can keep software up-to-date and compatible with the latest technologies.
 
 - **Transparency:**
   Detailed logs provide transparency into update history and any encountered errors, empowering users with information and control.
