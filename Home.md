@@ -1,4 +1,4 @@
-**PatchNova: Revolutionizing Updates **
+**PatchNova: Revolutionizing Updates**
 
 The Ultimate Ally for DevOps and System Management
 
